@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en-US">
+<head>
+    <meta charset="UTF-8">
+    <title>Lago Heights Website</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+    <!-- Local fonts and jQuery -->
+    <link rel="stylesheet" href="css/style.css">
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: "Roboto", sans-serif;
+        }
+    </style>
+</head>
+<body>
+    <div class="lhws-home-page">
+        <div class="lhws-home-page-header"></div>
+        <div class="lhws-home-page-map">
+            <span class="lhws-home-page-note">This is the original layout of the Lago Heights streets and houses. Hover over the map to find a house and click to view it</span>
+            <!-- Based on approach from https://imagemapper.noc.io/#/ -->
+            <svg class="lhws-home-page-svg-image" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1280 720" pointer-events="all">
+                <image width="1280" height="720" xlink:href="images/lhmap3-1280x720v3.png"></image>
+            </svg>
+        </div>
+        <div class="lhws-home-page-mobile-message">The original Lago Heights Web Site featured a map-driven interface that does not translate well to a small mobile screen. For small screens, use the Search feature instead. Read the last few paragraphs of the Main Story (under Stories on the menu) if you are not familiar with the general lay of the land. Or, rotate your phone to landscape and see the map.</div>
+    </div>
+
+    <div id="lhws-overlay" class="lhws-overlay"></div>
+    <div id="lhws-search-overlay" class="lhws-search-overlay"></div>
+    <div class="lhws-scratchpad"></div>
+
+    <script src="js/jquery.min.js"></script>
+    <script src="js/script.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            lhwsInitialize();
+        });
+    </script>
+</body>
+</html>
